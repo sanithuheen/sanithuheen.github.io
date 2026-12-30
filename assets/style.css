@@ -11,9 +11,9 @@
   --line: rgba(23, 23, 23, 0.09);
   --shadow: 0 12px 30px rgba(17, 17, 17, 0.06);
   --radius: 18px;
-  --font-headline: Georgia, "Times New Roman", Times, serif;
-  --font-body: "Segoe UI", Arial, sans-serif;
-  --font-secondary: "Trebuchet MS", "Segoe UI", sans-serif;
+  --font-headline: "EB Garamond", Georgia, "Times New Roman", Times, serif;
+  --font-body: "EB Garamond", Georgia, "Times New Roman", Times, serif;
+  --font-secondary: "EB Garamond", Georgia, "Times New Roman", Times, serif;
 }
 
 * {
