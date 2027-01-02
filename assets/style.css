@@ -127,9 +127,7 @@ ol {
 .name {
   font-size: clamp(2.2rem, 4vw, 3.2rem);
   margin: 0;
-  color: #fff;
-  -webkit-text-stroke: 1px #000;
-  paint-order: stroke fill;
+  color: #4a2c1a;
 }
 
 .name::after {
@@ -144,9 +142,7 @@ ol {
   margin: 10px 0 0;
   font-size: 0.9rem;
   font-weight: 600;
-  color: rgba(255, 255, 255, 0.9);
-  -webkit-text-stroke: 0.6px #000;
-  paint-order: stroke fill;
+  color: #4a2c1a;
   letter-spacing: 0.01em;
   text-transform: none;
 }
@@ -154,20 +150,18 @@ ol {
 .meta {
   margin-top: 8px;
   font-size: 0.82rem;
-  color: rgba(255, 255, 255, 0.9);
-  -webkit-text-stroke: 0.5px #000;
-  paint-order: stroke fill;
+  color: #4a2c1a;
   text-transform: uppercase;
 }
 
 .meta a {
-  color: #fff;
+  color: #4a2c1a;
   text-decoration: none;
   opacity: 0.95;
 }
 
 .meta a:hover {
-  color: #fff;
+  color: #4a2c1a;
   opacity: 1;
 }
 

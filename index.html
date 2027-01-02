@@ -331,26 +331,39 @@
 
     const profileImages = [
       'assets/Sanuthu_Heengama_Pic_2.jpg',
-      'assets/Profile_web.png',      
+      'assets/Profile_web.png',
+      'assets/Profle3.png',
+      'assets/Profile4.jpeg',
     ];
 
     const profileImage = document.getElementById('profileImage');
 
     function getRandomProfileImage() {
-      return profileImages[Math.floor(Math.random() * profileImages.length)];
+      let previousImage = null;
+      try {
+        previousImage = localStorage.getItem('lastProfileImage');
+      } catch (error) {
+        console.warn('Could not read the last profile image preference:', error);
+      }
+
+      const availableImages = profileImages.filter(image => image !== previousImage);
+      return availableImages[Math.floor(Math.random() * availableImages.length)];
     }
 
     function rotateProfileImage() {
       const newSrc = getRandomProfileImage();
 
-      if (newSrc !== profileImage.src) {
-        profileImage.style.opacity = '0';
+      profileImage.style.opacity = '0';
 
-        setTimeout(() => {
-          profileImage.src = newSrc;
-          profileImage.style.opacity = '1';
-        }, 300);
-      }
+      setTimeout(() => {
+        profileImage.src = newSrc;
+        try {
+          localStorage.setItem('lastProfileImage', newSrc);
+        } catch (error) {
+          console.warn('Could not save the last profile image preference:', error);
+        }
+        profileImage.style.opacity = '1';
+      }, 300);
     }
 
     setTimeout(() => {
