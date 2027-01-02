@@ -118,11 +118,11 @@
           </ul>
         </details>
         <div class="project-gallery video-gallery">
-          <video playsinline controls preload="metadata" aria-label="Multi-Camera Drone System video 1">
+          <video autoplay muted loop playsinline controls preload="auto" aria-label="Multi-Camera Drone System video 1">
             <source src="assets/multi-camera-drone-system-01.mp4.mp4" type="video/mp4">
             Your browser does not support embedded video.
           </video>
-          <video playsinline controls preload="metadata" aria-label="Multi-Camera Drone System video 2">
+          <video autoplay muted loop playsinline controls preload="auto" aria-label="Multi-Camera Drone System video 2">
             <source src="assets/multi-camera-drone-system-02.mp4.mp4" type="video/mp4">
             Your browser does not support embedded video.
           </video>
@@ -374,6 +374,12 @@
 
     lightbox.addEventListener('click', () => {
       lightbox.classList.remove('active');
+    });
+
+    document.querySelectorAll('.video-gallery video[autoplay]').forEach(video => {
+      video.play().catch(() => {
+        console.info('Drone video autoplay was blocked; use the video controls to start playback.');
+      });
     });
   </script>
 </body>
