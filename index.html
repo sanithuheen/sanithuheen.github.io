@@ -18,7 +18,7 @@
       <div class="avatar-wrap" data-reveal>
         <img class="avatar" id="profileImage" src="assets/Sanuthu_Heengama_Pic_2.jpg" alt="Sanithu Heengama" />
       </div>
-      <div>
+      <div class="identity-panel">
         <h1 class="name">Sanithu D. Heengama</h1>
         <p class="tagline">Sc. B. Computer Engineering (Hon) student @ Brown</p>
         <p class="meta">
@@ -62,7 +62,8 @@
         </div>
         <div class="project-subtitle">Laboratory for Engineering Man/Machine Systems (LEMS), Brown University</div>
         <div class="mentors"><strong>Mentors:</strong> Prof. Benjamin Kimia, Chiang-Heng Chien (Ph.D. Candidate)</div>
-        <div class="project-content">
+        <details class="project-content expandable">
+          <summary>Read more</summary>
           <ul>
             <li>Studying theoretical, algorithmic, and engineering foundations of 3D structure reconstruction from multiple 2D images.</li>
             <li>Implementing camera calibration to relate 3D world coordinates to 2D image coordinates.</li>
@@ -70,15 +71,15 @@
             <li>Estimating relative camera poses and performing triangulation for 3D point recovery.</li>
             <li>Leveraging optimization techniques to improve reconstruction accuracy and robustness.</li>
           </ul>
+        </details>
 
-          <div class="project-gallery">
+        <div class="project-gallery">
             <img src="assets/data_image_a.png" alt="Data image A" class="zoom-img" />
             <img src="assets/data_image_b.png" alt="Data image B" class="zoom-img" />
             <img src="assets/data_image_c.png" alt="Data image C" class="zoom-img" />
             <img src="assets/Preliminary_a.png" alt="Preliminary image A" class="zoom-img" />
             <img src="assets/Preliminary_b.png" alt="Preliminary image B" class="zoom-img" />
             <img src="assets/Preliminary_c.png" alt="Preliminary image C" class="zoom-img" />
-          </div>
         </div>
       </div>
 
@@ -89,14 +90,15 @@
         </div>
         <div class="project-subtitle">Biomedical Engineering & Warren Alpert Medical School, Brown University</div>
         <div class="mentors"><strong>Mentor:</strong> Prof. J.J. Trey Crisco III</div>
-        <div class="project-content">
+        <details class="project-content expandable">
+          <summary>Read more</summary>
           <ul>
             <li>Extended and validated open-source 3D Slicer tools (SlicerAutoscoperM, Hierarchical 3D Registration) for markerless in vivo skeletal kinematic tracking from biplane videoradiography.</li>
             <li>Assessed tracking accuracy across multiple skeletal structures and joint implants using Bland-Altman statistical analysis benchmarked against marker-based methods.</li>
             <li>Applied multi-view 3D reconstruction and camera calibration principles to biplane radiographic pose estimation workflows.</li>
             <li>Collaborated with a multi-institutional research consortium (Brown, Mayo Clinic, Kitware) supporting global adoption of open-source musculoskeletal tracking software.</li>
           </ul>
-        </div>
+        </details>
       </div>
 <div class="project-item">
         <div class="project-header">
@@ -105,11 +107,22 @@
         </div>
         <div class="project-subtitle">Laboratory for Engineering Man/Machine Systems (LEMS), Brown University</div>
         <div class="mentors"><strong>Mentor:</strong> Prof. Benjamin Kimia, Yuki Saikachi (Ph.D. Candidate)</div>
-        <div class="project-content">
+        <details class="project-content expandable">
+          <summary>Read more</summary>
           <ul>
             <li>Designing and developing a Department of Defence (DOD) -funded drone equipped with 16 cameras for multi-view imaging and machine perception.</li>
             <li>Developing a synchronized multi-camera platform for 3D reconstruction research.</li>
           </ul>
+        </details>
+        <div class="project-gallery video-gallery">
+          <video autoplay muted loop playsinline controls aria-label="Multi-Camera Drone System video 1">
+            <source src="assets/multi-camera-drone-system-01.mp4" type="video/mp4">
+            Your browser does not support embedded video.
+          </video>
+          <video autoplay muted loop playsinline controls aria-label="Multi-Camera Drone System video 2">
+            <source src="assets/multi-camera-drone-system-02.mp4" type="video/mp4">
+            Your browser does not support embedded video.
+          </video>
         </div>
       </div>
       <div class="project-item">
@@ -119,14 +132,15 @@
         </div>
         <div class="project-subtitle">Interactive 3D Vision & Learning Lab (IVL), Brown University</div>
         <div class="mentors"><strong>Mentors:</strong> Prof. Srinath Sridhar, Research Assistant Angela Xing</div>
-        <div class="project-content">
+        <details class="project-content expandable">
+          <summary>Read more</summary>
           <ul>
             <li>Collected visuotactile dataset on single-hand and bimanual manipulation of deformable objects using the Brown Interaction Capture System (BrICS).</li>
             <li>Designed and fabricated UMI gripper with integrated tactile sensors for robotic manipulation studies.</li>
             <li>Implemented deformable 3D Gaussian splatting reconstruction for ground truth particle tracking in dynamic scenes.</li>
             <li>Applied advanced camera calibration techniques for accurate spatial-temporal reconstruction.</li>
           </ul>
-        </div>
+        </details>
       </div>
     </section>
 
@@ -140,7 +154,8 @@
         </div>
         <div class="project-subtitle">Brown University & RISD Collaborative Design Project</div>
         <div class="mentors"><strong>Advisors:</strong> Dr. Celinda Kofron (Academic), Dr. Wai-Kit Lo, M.D (Clinical)</div>
-        <div class="project-content">
+        <details class="project-content expandable">
+          <summary>Read more</summary>
           <p>Co-leading a year-long capstone effort to redesign High-Resolution Esophageal Manometry (HRM) into a patient-friendly, clinically robust medical device. The project encompasses:</p>
           <ul>
             <li><strong>Sensing Innovation:</strong> Novel sensor form factors and biocompatible materials for improved patient comfort.</li>
@@ -149,7 +164,7 @@
             <li><strong>Validation & Manufacturability:</strong> Clinical validation against industry standards and design for manufacturability.</li>
             <li><strong>IP Strategy:</strong> Patent planning and hospital integration pathways.</li>
           </ul>
-        </div>
+        </details>
       </div>
 
       <div class="project-item">
@@ -159,7 +174,8 @@
         </div>
         <div class="project-subtitle">Brown University — Advanced AI Systems Project</div>
         <div class="mentors"><strong>Mentor:</strong> Prof. Gaitskell</div>
-        <div class="project-content">
+        <details class="project-content expandable">
+          <summary>Read more</summary>
           <ul>
             <li>Designed and implemented a black-hole orbital simulation environment with custom state/action/reward spaces.</li>
             <li>Trained RL agents using PPO and DQN algorithms to maintain stable orbits while avoiding collision and boundaries.</li>
@@ -167,7 +183,7 @@
             <li>Integrated Physics-Informed Neural Networks (PINNs) to enhance model robustness and sample efficiency.</li>
             <li>Optimized training pipeline for convergence and generalization across diverse scenarios.</li>
           </ul>
-        </div>
+        </details>
       </div>
     </section>
 
@@ -258,17 +274,22 @@
 
     <section id="education" class="card" data-reveal>
       <h2>Education</h2>
-      <p><strong>Brown University</strong></p>      <ul>
-        <li>Sc.B. Computer Engineering (Honors Track), Aug 2023 – May 2027</li>
-        <li>GPA: 3.8/4.0</li>
-      </ul>
-      <p><strong>Colombo International School</strong></p>
-      <ul>
-        <li>Graduated Aug 2023</li>
-        <li>A-Levels: 4× A* (2021)</li>
-        <li>IGCSE: 10× A*</li>
-        <li>GPA: 4.0/4.0</li>
-      </ul>
+      <details class="expandable education-details">
+        <summary><strong>Brown University</strong> — Read more</summary>
+        <ul>
+          <li>Sc.B. Computer Engineering (Honors Track), Aug 2023 – May 2027</li>
+          <li>GPA: 3.8/4.0</li>
+        </ul>
+      </details>
+      <details class="expandable education-details">
+        <summary><strong>Colombo International School</strong> — Read more</summary>
+        <ul>
+          <li>Graduated Aug 2023</li>
+          <li>A-Levels: 4× A* (2021)</li>
+          <li>IGCSE: 10× A*</li>
+          <li>GPA: 4.0/4.0</li>
+        </ul>
+      </details>
     </section>
 
     <section id="contact" class="card" data-reveal>
