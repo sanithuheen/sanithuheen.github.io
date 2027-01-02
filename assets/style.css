@@ -79,14 +79,10 @@ ol {
 /* Header & Nav */
 .site-header {
   position: relative;
-  background-image:
-    linear-gradient(rgba(17, 17, 17, 0.18), rgba(17, 17, 17, 0.08)),
-    url('hero.jpg');
-  background-size: cover;
-  background-position: center;
+  background: transparent;
   padding: 52px 0 38px;
   min-height: 280px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid var(--line);
 }
 
 .container {
@@ -99,13 +95,6 @@ ol {
   display: flex;
   align-items: center;
   gap: 28px;
-}
-
-.identity-panel {
-  padding: 18px 24px;
-  background: rgba(0, 0, 0, 0.78);
-  border-radius: 12px;
-  color: #fff;
 }
 
 .avatar-wrap {
@@ -139,6 +128,11 @@ ol {
   font-size: clamp(2.2rem, 4vw, 3.2rem);
   margin: 0;
   color: #fff;
+  width: fit-content;
+  max-width: 100%;
+  padding: 8px 12px;
+  background: rgba(0, 0, 0, 0.78);
+  border-radius: 6px;
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
 }
 
@@ -151,7 +145,12 @@ ol {
 }
 
 .tagline {
+  width: fit-content;
+  max-width: 100%;
   margin: 10px 0 0;
+  padding: 6px 10px;
+  background: rgba(0, 0, 0, 0.78);
+  border-radius: 4px;
   font-size: 0.9rem;
   font-weight: 600;
   color: rgba(255, 255, 255, 0.9);
@@ -160,7 +159,12 @@ ol {
 }
 
 .meta {
+  width: fit-content;
+  max-width: 100%;
   margin-top: 8px;
+  padding: 5px 10px;
+  background: rgba(0, 0, 0, 0.78);
+  border-radius: 4px;
   font-size: 0.82rem;
   color: rgba(255, 255, 255, 0.9);
   text-transform: uppercase;
@@ -506,11 +510,6 @@ main.container {
     flex-direction: column;
     align-items: flex-start;
     text-align: left;
-  }
-
-  .identity-panel {
-    max-width: 100%;
-    padding: 16px 18px;
   }
 
   .avatar-wrap {
